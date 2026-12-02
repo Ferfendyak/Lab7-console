@@ -19,3 +19,4 @@ int main()
     T = p + (n - p * m) / s;
     printf("T = %lf\n", T);
 }// Lab 9: changes
+// Lab 10: change from clone1
